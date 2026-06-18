@@ -1,0 +1,28 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Local data / knowledge base / client assets
+data/
+*.pdf
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs / test artifacts
+*.log
+*_results.json
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
